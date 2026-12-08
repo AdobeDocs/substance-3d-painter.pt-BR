@@ -2,9 +2,9 @@
 title: Versão 12.2
 description: Notas de versão da versão 12.2
 helpx_description: "Substance 3D Painter"
-source-git-commit: 4fa8be7a1541a441d2476bc10ddddbed39c82366
+source-git-commit: b3f1628354631ca5297217cac7895b242f8b9392
 workflow-type: tm+mt
-source-wordcount: '2068'
+source-wordcount: '2316'
 ht-degree: 0%
 ---
 
@@ -94,7 +94,7 @@ A ferramenta **Preenchimento de polígono** foi reformulada com uma nova interfa
 
 >[!NOTE]
 >
-> Para obter mais informações sobre a ferramenta **Preenchimento de Polígono**, confira a [página de documentação dedicada](https://experienceleague.adobe.com/pt-br/docs/substance-3d-painter/using/painting/paint-tools/polygon-fill).
+> Para obter mais informações sobre a ferramenta **Preenchimento de Polígono**, confira a [página de documentação dedicada](https://experienceleague.adobe.com/en/docs/substance-3d-painter/using/painting/paint-tools/polygon-fill).
 
 ### Nova pintura em gaiola no modo de Fça bake
 
@@ -158,7 +158,7 @@ O novo **modo de pintura de gaiola** é um deslocamento de gaiola por pixel que 
 
 >[!NOTE]
 >
-> Para obter mais informações sobre como fazer bake, confira a [página de documentação dedicada](https://experienceleague.adobe.com/pt-br/docs/substance-3d-painter/using/baking/baking).
+> Para obter mais informações sobre como fazer bake, confira a [página de documentação dedicada](https://experienceleague.adobe.com/en/docs/substance-3d-painter/using/baking/baking).
 
 ### Novo realce de conjunto de texturas no visor
 
@@ -228,9 +228,38 @@ Recursos e aprimoramentos adicionais foram adicionados nesta versão:
 
   Uma nova entrada de mapa de mecanismo `mesh_uv_neighbor` está disponível para materiais e filtros de Substance. Funciona como uma textura de advecção UV para encontrar o outro lado de uma costura de Ilha UV. Seus canais vermelho e verde armazenam a advecção UV usada para alcançar o pixel vizinho através de uma costura UV.
 
-  Para obter mais informações sobre essas texturas de mecanismo, consulte a [página de documentação dedicada](https://experienceleague.adobe.com/pt-br/docs/substance-3d-painter/using/content/creating-custom-effects/mesh-based-input).
+  Para obter mais informações sobre essas texturas de mecanismo, consulte a [página de documentação dedicada](https://experienceleague.adobe.com/en/docs/substance-3d-painter/using/content/creating-custom-effects/mesh-based-input).
 
 ## Notas de versão
+
+### 12.2.1
+
+Data de lançamento: **2026/12/08**
+
+Resumo: **Versão secundária**
+
+**Adicionado:**
+
+* &amp;lbrack;Fazendo bake&amp;rbrack; A visualização de Erro de Correspondência Máxima usa Correspondência por Nome
+
+**Corrigido:**
+
+* &amp;lbrack;Crash&amp;brack; Exportar malha com alguns símbolos especiais no nome da câmera pode levar a um travamento
+* &amp;lbrack;Crash&amp;rbrack;&amp;lbrack;Pesquisa salva&amp;rbrack; Expandindo a lista de bibliotecas enquanto uma consulta salva é selecionada
+* &amp;lbrack;Crash&amp;rbrack; Excluir camadas com algumas pilhas de camadas específicas
+* &amp;lbrack;Fazendo bake&amp;rbrack; Gaiola orienta a geometria ao pintar em uma Ilha UV
+* &amp;lbrack;Fazendo bake&amp;rbrack; Caixa desaparece ao alternar do modo de caixa de Tinta para o modo Automático
+* &amp;lbrack;Mac&amp;rbrack;&amp;lbrack;Fazendo bake&amp;rbrack; Problema de desempenho no visor do modo de fça bake com pintura em gaiola
+* &amp;lbrack;Projeto&amp;rbrack; Salvar pop-up aparece ao fechar mesmo quando o projeto não foi modificado
+* &amp;lbrack;Visor&amp;rbrack; Atraso do cursor na parte inferior do visor do modo de fça bake
+* &amp;lbrack;Engine&amp;rbrack; Dispositivo de GPU perdido ao recalcular pilhas de camadas específicas
+* &amp;lbrack;Mac&amp;rbrack;&amp;lbrack;OpenPBR&amp;rbrack; Textura artefatos em viewport com valores específicos de escala de raios de subsuperfície
+* &amp;lbrack;Biblioteca&amp;rbrack; o Painter pode ficar travado ao gerar miniaturas de mapas de ambiente
+* &amp;lbrack;Windows&amp;rbrack;&amp;lbrack;Nvidia&amp;rbrack; A geração de visualizações de pincel e material pode levar a um TDR.
+* &amp;lbrack;Export&amp;rbrack; &amp;lbrack;USD&amp;rbrack; A configuração de parede fina está sempre desativada ao exportar projetos/configurações de OpenPBR
+* &amp;lbrack;Export&amp;rbrack; Sbsar exportado de um projeto usando o fim do OpenPBR com usos de ASM
+* &amp;lbrack;Python&amp;rbrack; Problemas na iteração da lista de canais após as mudanças de OpenPBR
+* &amp;lbrack;Python&amp;rbrack; Algumas funções obsoletas geram um aviso, mas não dizem quem são
 
 ### 12.2.0
 
@@ -241,45 +270,45 @@ Resumo: **Esta atualização é uma versão principal. Ela adiciona um novo recu
 **Adicionado:**
 
 * Fazendo bake, pintura em gaiola
-* &preto;Pintura em gaiola&rbrack; Criar interface de Tinta básica em gaiola
-* &preto;Pintura em gaiola&rbrack; Novas opções de Visualização em gaiola
-* &preto;Pintura em gaiola&rbrack; Editável Ferramenta Selecionar / Preencher
-* &preto;Pintura em gaiola&rbrack; Mostrar Modo Combinar na barra de ferramentas
-* &preto;Pintura em gaiola&rbrack; Alterações na interface do controle deslizante HDR
-* &preto;Pintura de gaiola&rbrack; sombreador de visualização
-* &preto;Pintura em gaiola&rbrack; Redefinir opções da pilha
+* &amp;preto;Pintura em gaiola&amp;rbrack; Criar interface de Tinta básica em gaiola
+* &amp;preto;Pintura em gaiola&amp;rbrack; Novas opções de Visualização em gaiola
+* &amp;preto;Pintura em gaiola&amp;rbrack; Editável Ferramenta Selecionar / Preencher
+* &amp;preto;Pintura em gaiola&amp;rbrack; Mostrar Modo Combinar na barra de ferramentas
+* &amp;preto;Pintura em gaiola&amp;rbrack; Alterações na interface do controle deslizante HDR
+* &amp;preto;Pintura de gaiola&amp;rbrack; sombreador de visualização
+* &amp;preto;Pintura em gaiola&amp;rbrack; Redefinir opções da pilha
 * Melhorias na ferramenta Preenchimento de polígono
-* &amp;Preenchimento de polígono&rbrack; Adicionar correção de polígono
-* &amp;Preenchimento de polígono&rbrack; Adicionar loop de polígono
-* &amp;Preenchimento de polígono&rbrack; suporte para Simetria com Loop/Correção
-* &amp;Preenchimento do polígono&rbrack; visualização da borda da Simetria
-* &amp;Preenchimento de polígono&rbrack; Remover triângulos com loops e loops parciais
-* &preto;Preenchimento de polígono&rbrack; Wireframe visível somente para o Conjunto de texturas ativo
-* &preto;Preenchimento de polígono&rbrack; Realce de borda vermelha em triângulos não clicáveis
-* &preenchimento;Preenchimento de polígono&rbrack; Não desative as opções do modo de preenchimento
-* &amp;Preenchimento de polígono&rbrack; Permitir a definição de todas as propriedades de canal com o Preenchimento de polígono
-* &amp;Preenchimento de polígono&rbrack; Retomar traçado anterior funciona com Preenchimento de polígono
-* &preto;Preenchimento de polígono&rbrack; Mostrar cursor proibido em conjuntos de texturas não ativos
-* &amp;Preenchimento do polígono&rbrack; ALT visualização instantânea
-* &amp;Preenchimento de Polígono&rbrack; Atalho para alternar temporariamente para Polyloop (SHIFT+A)
-* &preto;Visor&rbrack; Mostrar conjunto de texturas / realce de seleção de Bloco UV
-* &lbrack;Visor&rbrack; Adicionar suporte para Transparência Independente da Ordem no visor em tempo real
-* &lbrack;Configurações de exibição&rbrack; Reorganizar as configurações de exibição em novos grupos
-* &lbrack;Tool&brack; Adicionar suporte para mesclagem aditiva com pinceladas
-* &lbrack;Tool&brack; Adicionar suporte para mesclagem aditiva com Preenchimento de Polígono
-* &lbrack;USD&rbrack; O USD exportado com mapa de opacidade torna tudo transparente em Arnold
-* &lbrack;Nvidia&rbrack; Adicionar aviso sobre os drivers Nvidia mais recentes (616.56 a 617.14)
+* &amp;Preenchimento de polígono&amp;rbrack; Adicionar correção de polígono
+* &amp;Preenchimento de polígono&amp;rbrack; Adicionar loop de polígono
+* &amp;Preenchimento de polígono&amp;rbrack; suporte para Simetria com Loop/Correção
+* &amp;Preenchimento do polígono&amp;rbrack; visualização da borda da Simetria
+* &amp;Preenchimento de polígono&amp;rbrack; Remover triângulos com loops e loops parciais
+* &amp;preto;Preenchimento de polígono&amp;rbrack; Wireframe visível somente para o Conjunto de texturas ativo
+* &amp;preto;Preenchimento de polígono&amp;rbrack; Realce de borda vermelha em triângulos não clicáveis
+* &amp;preenchimento;Preenchimento de polígono&amp;rbrack; Não desative as opções do modo de preenchimento
+* &amp;Preenchimento de polígono&amp;rbrack; Permitir a definição de todas as propriedades de canal com o Preenchimento de polígono
+* &amp;Preenchimento de polígono&amp;rbrack; Retomar traçado anterior funciona com Preenchimento de polígono
+* &amp;preto;Preenchimento de polígono&amp;rbrack; Mostrar cursor proibido em conjuntos de texturas não ativos
+* &amp;Preenchimento do polígono&amp;rbrack; ALT visualização instantânea
+* &amp;Preenchimento de Polígono&amp;rbrack; Atalho para alternar temporariamente para Polyloop (SHIFT+A)
+* &amp;preto;Visor&amp;rbrack; Mostrar conjunto de texturas / realce de seleção de Bloco UV
+* &amp;lbrack;Visor&amp;rbrack; Adicionar suporte para Transparência Independente da Ordem no visor em tempo real
+* &amp;lbrack;Configurações de exibição&amp;rbrack; Reorganizar as configurações de exibição em novos grupos
+* &amp;lbrack;Tool&amp;brack; Adicionar suporte para mesclagem aditiva com pinceladas
+* &amp;lbrack;Tool&amp;brack; Adicionar suporte para mesclagem aditiva com Preenchimento de Polígono
+* &amp;lbrack;USD&amp;rbrack; O USD exportado com mapa de opacidade torna tudo transparente em Arnold
+* &amp;lbrack;Nvidia&amp;rbrack; Adicionar aviso sobre os drivers Nvidia mais recentes (616.56 a 617.14)
 * Adicionar nova entrada de mapa do mecanismo “mesh_uv_neighbor”
 * Atualize os baker para a versão 3.23.0
 * Atualize o mecanismo de Substance para a versão 9.6.1
 
 **Corrigido:**
 
-* &lbrack;Fazendo bake&rbrack; A Oclusão de ambiente Ignorar face de fundo pelo nome da malha não funciona
-* &lbrack;Fazendo bake&rbrack; &lbrack;AMD&rbrack; Dispositivo perdido ao fazer bake com malhas pesadas de alta espessura
-* &lbrack;Desempenho&rbrack; Painter hogs VRAM uso
-* &lbrack;Viewport&rbrack; texturas ausentes ao abrir projetos em telas HDPI
-* O modo de mesclagem &preto;Tool&rbrack; fica esmaecido ao pintar em uma máscara
+* &amp;lbrack;Fazendo bake&amp;rbrack; A Oclusão de ambiente Ignorar face de fundo pelo nome da malha não funciona
+* &amp;lbrack;Fazendo bake&amp;rbrack; &amp;lbrack;AMD&amp;rbrack; Dispositivo perdido ao fazer bake com malhas pesadas de alta espessura
+* &amp;lbrack;Desempenho&amp;rbrack; Painter hogs VRAM uso
+* &amp;lbrack;Viewport&amp;rbrack; texturas ausentes ao abrir projetos em telas HDPI
+* O modo de mesclagem &amp;preto;Tool&amp;rbrack; fica esmaecido ao pintar em uma máscara
 * Pastas temporárias não excluídas após a exportação na rede
-* &lbrack;USD&rbrack; A geometria USD exportada é dividida ao longo das bordas UV
-* &lbrack;USD&rbrack; Congelar ao carregar USDz malformado
+* &amp;lbrack;USD&amp;rbrack; A geometria USD exportada é dividida ao longo das bordas UV
+* &amp;lbrack;USD&amp;rbrack; Congelar ao carregar USDz malformado
