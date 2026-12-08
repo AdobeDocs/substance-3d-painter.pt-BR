@@ -2,9 +2,9 @@
 title: Versão 12.2
 description: Notas de versão da versão 12.2
 helpx_description: "Substance 3D Painter"
-source-git-commit: 4fa8be7a1541a441d2476bc10ddddbed39c82366
+source-git-commit: b3f1628354631ca5297217cac7895b242f8b9392
 workflow-type: tm+mt
-source-wordcount: '2068'
+source-wordcount: '2316'
 ht-degree: 0%
 ---
 
@@ -231,6 +231,35 @@ Recursos e aprimoramentos adicionais foram adicionados nesta versão:
   Para obter mais informações sobre essas texturas de mecanismo, consulte a [página de documentação dedicada](https://experienceleague.adobe.com/pt-br/docs/substance-3d-painter/using/content/creating-custom-effects/mesh-based-input).
 
 ## Notas de versão
+
+### 12.2.1
+
+Data de lançamento: **2026/12/08**
+
+Resumo: **Versão secundária**
+
+**Adicionado:**
+
+* &lbrack;Fazendo bake&rbrack; A visualização de Erro de Correspondência Máxima usa Correspondência por Nome
+
+**Corrigido:**
+
+* &lbrack;Crash&brack; Exportar malha com alguns símbolos especiais no nome da câmera pode levar a um travamento
+* &lbrack;Crash&rbrack;&lbrack;Pesquisa salva&rbrack; Expandindo a lista de bibliotecas enquanto uma consulta salva é selecionada
+* &lbrack;Crash&rbrack; Excluir camadas com algumas pilhas de camadas específicas
+* &lbrack;Fazendo bake&rbrack; Gaiola orienta a geometria ao pintar em uma Ilha UV
+* &lbrack;Fazendo bake&rbrack; Caixa desaparece ao alternar do modo de caixa de Tinta para o modo Automático
+* &lbrack;Mac&rbrack;&lbrack;Fazendo bake&rbrack; Problema de desempenho no visor do modo de fça bake com pintura em gaiola
+* &lbrack;Projeto&rbrack; Salvar pop-up aparece ao fechar mesmo quando o projeto não foi modificado
+* &lbrack;Visor&rbrack; Atraso do cursor na parte inferior do visor do modo de fça bake
+* &lbrack;Engine&rbrack; Dispositivo de GPU perdido ao recalcular pilhas de camadas específicas
+* &lbrack;Mac&rbrack;&lbrack;OpenPBR&rbrack; Textura artefatos em viewport com valores específicos de escala de raios de subsuperfície
+* &lbrack;Biblioteca&rbrack; o Painter pode ficar travado ao gerar miniaturas de mapas de ambiente
+* &lbrack;Windows&rbrack;&lbrack;Nvidia&rbrack; A geração de visualizações de pincel e material pode levar a um TDR.
+* &lbrack;Export&rbrack; &lbrack;USD&rbrack; A configuração de parede fina está sempre desativada ao exportar projetos/configurações de OpenPBR
+* &lbrack;Export&rbrack; Sbsar exportado de um projeto usando o fim do OpenPBR com usos de ASM
+* &lbrack;Python&rbrack; Problemas na iteração da lista de canais após as mudanças de OpenPBR
+* &lbrack;Python&rbrack; Algumas funções obsoletas geram um aviso, mas não dizem quem são
 
 ### 12.2.0
 

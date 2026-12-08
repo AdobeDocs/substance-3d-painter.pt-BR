@@ -1,12 +1,9 @@
 ---
-breadcrumb-title: ""
 description: Analise os problemas conhecidos do Substance 3D Painter para se manter informado sobre as limitações atuais e as soluções alternativas da versão mais recente.
 title: Problemas conhecidos
-user-guide-description: ""
-user-guide-title: ""
-source-git-commit: a03b6eb503f036d0ea991ebffe4996fde2f0ffb9
+source-git-commit: b3f1628354631ca5297217cac7895b242f8b9392
 workflow-type: tm+mt
-source-wordcount: '925'
+source-wordcount: '1010'
 ht-degree: 0%
 ---
 
@@ -15,21 +12,30 @@ ht-degree: 0%
 Esta página lista todos os problemas conhecidos ativos presentes na v12.2.0 do Substance 3D Painter:
 
 * `[Baking]` AO incorreto em cubos simples
+* `[Baking]` Correspondência por interpretação de sufixo de nome incorreta
 * `[Baking]` emendas Uv não aparecem após a reimportação de mes
 * `[Baking]` artefatos tipo grade com algumas configurações
+* `[Baking]` Falhas de geometria do compartimento ao pintar em uma Ilha UV
+* O compartimento `[Baking]` desaparece ao alternar do modo de compartimento de Tinta para o modo Automático
+
+* `[Engine]` Erro ao usar Materiais inteligentes se o Conjunto de Textura não tiver bloco 1001
+* `[Engine]` Pintura com a ferramenta Clonar nas cores normais de mudança de canal incorreta
+* A máscara de geometria `[Engine]` mostra artefatos em bordas UV com camadas instanciadas
+* Dispositivo de GPU `[Engine]` perdido ao recomputar pilhas de camadas específicas
+* `[Engine]` Problemas de cores com canais de usuário usados em filtros personalizados usando o ponto de ancoragem
 
 * `[Substance]` Vários erros ortográficos nos recursos
 * `[Substance]` Espaço em branco interrompe a condição de visibilidade
 * `[Substance]` Predefinições para alguns materiais levam muito tempo para carregar
 * `[Substance]` Não é possível importar o recurso com usos mistos
 
-* `[Engine]` Erro ao usar Materiais inteligentes se o Conjunto de Textura não tiver bloco 1001
-* `[Engine]` Pintura com a ferramenta Clonar nas cores normais de mudança de canal incorreta
-* A máscara de geometria `[Engine]` mostra artefatos em bordas UV com camadas instanciadas
-
 * `[Color Management]` Associações incompatíveis com gerador não usadas na máscara
 * A saída do filtro `[Color Management]` não foi considerada corretamente
 * `[Color Management]` conversões de espaço de cores HDR com ACE no Linux produzem cores apertadas
+
+* `[Mac]` `[OpenPBR]` artefatos de Textura no visor com valores de escala de raio de subsuperfície específicos
+* `[Mac]` `[Baking]` Problema de desempenho no visor do modo de fça bake com pintura em gaiola
+* `[Mac]` Polarização de mipmap da filtragem de Textura nas Configurações de Exibição não tem efeito
 
 * Os recursos `[Shelf]` obtêm o uso incorreto se colocados em uma pasta com um nome específico
 * `[Shelf]` `[Substance]` Dados do usuário não levados em conta para geração de miniatura de prateleira
@@ -40,6 +46,9 @@ Esta página lista todos os problemas conhecidos ativos presentes na v12.2.0 do 
 * `[Scripting]` Erro de digitação `[Javascript]` “Desabilitado” ao especificar o parâmetro de pontilhamento em funções de exportação
 * `[Scripting]` `[Python]` Vários erros de digitação no módulo substance_painter.project
 
+* `[Export]` exportações de GLTF no tamanho incorreto
+* `[Export]` Sbsar exportado de um projeto usando OpenPBR terminou com usos de ASM
+
 * `[Path]` a mesclagem de Height de vários caminhos pode causar artefatos
 * `[Path]` Problema de visibilidade da seleção de quadrado azul
 
@@ -49,8 +58,8 @@ Esta página lista todos os problemas conhecidos ativos presentes na v12.2.0 do 
 * `[Viewport]` Atraso do cursor na parte inferior do visor do modo de fça bake
 * `[Viewport]` Arrastar a seleção de preenchimento de polígono de uma janela para outra pode causar atrasos do visor
 
-* `[Cage Painting]` Falhas de geometria do compartimento ao pintar em uma Ilha UV
-* Problema de desempenho do `[Cage Painting]` no visor do modo de fça bake no Mac
+* `[Python]` Algumas funções preteridas geram um aviso, mas não dizem quem são
+* `[Python]` `[Documentation]` Nomes de canais incorretos listados na classe OpenPBR11
 
 * `[gltf]` Não é possível abrir arquivos exportados pelo Babylon Exportador
 * `[Displacement]` Falha ao pintar
@@ -72,7 +81,6 @@ Esta página lista todos os problemas conhecidos ativos presentes na v12.2.0 do 
 * `[UV Tile sequence]` mapas de posição não foram importados corretamente
 * A máscara de combinação de Height `[UVTiles]` não é atualizada com a máscara de Bloco UV
 * `[Import]` Não é possível importar o arquivo obj com valores “nan”
-* `[Export]` exportações de GLTF no tamanho incorreto
 * O nome `[Texture Set]` pode estar vazio
 * `[Layer stack]` Copiar para alternar máscara para modo de material
 * `[UI]` Erro de ortografia nas configurações do criador de pincel
@@ -94,11 +102,10 @@ Esta página lista todos os problemas conhecidos ativos presentes na v12.2.0 do 
 * `[FBX]` problemas de dimensionamento
 * `[Texture set list]` Blocos UV podem ser selecionados ao mesmo tempo que um conjunto de texturas
 * `[Paint Properties]` Clicar com o botão direito do mouse na janela de propriedades da tinta não abre o menu pop-up de predefinições
-* `[MACOS]` `[Subsurface Scattering]` Ruído de memória com alguns valores de Escala de Raio SS
-* `[Mac]` Polarização de mipmap da filtragem de Textura nas Configurações de Exibição não tem efeito
 * `[Project]` Salvar pop-up aparece ao fechar mesmo quando o projeto não foi modificado
 * `[Library]` O Painter pode ficar travado ao gerar miniaturas de mapas de ambiente
 * `[Windows]` A geração `[Nvidia]` de exibições de pincel e material pode levar a um TDR.
+* `[Mesh import]` bitangents incorretos não identificados
 * Os recursos não quadrados são esticados quando usados nos slots do canal de pincel
 * Falha ao decodificar a substância
 * UVs não perfeitamente sobrepostos podem criar artefatos
@@ -117,7 +124,7 @@ Esta página lista todos os problemas conhecidos ativos presentes na v12.2.0 do 
 * As modificações dos parâmetros de pincel na barra de ferramentas contextual não aparecem no histórico
 * Não é possível renomear ou excluir predefinições de exportação se você já as excluiu e recriou nesta sessão
 * O mapeamento de canal não funciona para a visualização da ferramenta de projeção em alguns casos
-* O erro de correspondência de malha não ignora outras políticas altas quando a opção Corresponder por nome e a Textura selecionada estiverem ativadas apenas
+* Aumentar a resolução do conjunto de texturas de 2k para 4k em projetos pesados resulta em perda de informações do canal
 
 ## Estabilidade
 
@@ -128,4 +135,5 @@ Esta página lista todos os problemas conhecidos ativos presentes na v12.2.0 do 
 * `[Crash]` A criação de textos muito longos na Faixa de Opções pode falhar
 * `[Crash]` Retornando ao modo de pintura após a perda do dispositivo na faz bake
 * `[Crash]` Sair do Painter após cancelar a exportação de mapas
-* `[Crash]` Exportando malha com alguns símbolos especiais no nome da câmera
+* `[Crash]` Exportar malha com alguns símbolos especiais no nome da câmera pode levar a uma falha
+* `[Crash]` Reimportar malha após copiar conteúdo
