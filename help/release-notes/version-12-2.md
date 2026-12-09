@@ -2,9 +2,9 @@
 title: Versão 12.2
 description: Notas de versão da versão 12.2
 helpx_description: "Substance 3D Painter"
-source-git-commit: b3f1628354631ca5297217cac7895b242f8b9392
+source-git-commit: e99584a9408ca079027ca196c7be434d3e73fc76
 workflow-type: tm+mt
-source-wordcount: '2316'
+source-wordcount: '2330'
 ht-degree: 0%
 ---
 
@@ -112,9 +112,7 @@ O novo **modo de pintura de gaiola** é um deslocamento de gaiola por pixel que 
 
   Um parâmetro de **Intensidade** na barra de ferramentas superior define o valor de deslocamento aplicado pelo traçado. Os controles usuais de **Tamanho**, **Fluxo**, **Opacidade do traçado** e **Espaçamento** também estão disponíveis, bem como um botão **Inverter valor**. A Simetria também é compatível.
 
-  ![](../assets/v12-2/v12_cage_toolbar.png)
-
-  ![](../assets/v12-2/v12_cage_painting_demo.gif)
+  ![](../assets/v12-2/v12_cage_toolbar.png)![](../assets/v12-2/v12_cage_painting_demo.gif)
 
 * **Usar o Preenchimento de Polígono para selecionar e preencher partes inteiras da malha**
 
@@ -241,6 +239,7 @@ Resumo: **Versão secundária**
 **Adicionado:**
 
 * &lbrack;Fazendo bake&rbrack; A visualização de Erro de Correspondência Máxima usa Correspondência por Nome
+* &lbrack;Desempenho&rbrack; Desfragmentar a memória da GPU quando o Painter estiver ocioso ou fora de foco
 
 **Corrigido:**
 
